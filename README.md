@@ -1,37 +1,50 @@
-# 2Be.vip — Learn English
+# 2Be.vip — Content Menu
 
-Free English-learning posts from the 2Be.vip community: songs, stories, handwriting reels and slideshows for Arabic speakers.
+Free, ready-to-post English-learning videos for Arabic speakers. Pick a style below, open it, download the video and copy its caption.
 
-## Latest content — download from here
 
-Newest ready-to-post videos, with the video file, cover and caption in each post folder:
+## [English Songs](https://github.com/waseemRIT/2be-vip-songs)
 
-- **[2Be Songs](https://github.com/waseemRIT/2be-vip-songs)**: 176 English songs in 8 handmade styles, plus the Felt Songs
-- **[2Be Stories](https://github.com/waseemRIT/2be-vip-stories)**: Sami Family, Youssef, Hamada, Haj Idrees
-- **[2Be Reels](https://github.com/waseemRIT/2be-vip-reels)**: handwriting reels, slideshows, brag reels
+Songs in 8 handmade styles, the Felt Songs, and short 5-word Word Reels.
 
-## Series
-
-| | Series | Posts |
+| | Style | Posts |
 |---|---|---|
-| <img src="felt-songs/sample.gif" width="120"> | **[2Be Felt Songs](felt-songs/)**<br>Kids' songs in a handmade felt style that teach English words with an Egyptian Arabic song. | 13 |
-| <img src="hamada-shadow-puppet/sample.gif" width="120"> | **[Hamada — Shadow Puppet Stories](hamada-shadow-puppet/)**<br>Short emotional shadow-puppet stories about Hamada, told by an Egyptian narrator, each ending on hope through English. | 18 |
-| <img src="woven-stories/sample.gif" width="120"> | **[Woven Stories](woven-stories/)**<br>Ink-on-silk woven-thread animation: an idea told as threads weaving on a loom. | 1 |
-| <img src="sami-family/sample.gif" width="120"> | **[2Be with the Sami Family](sami-family/)**<br>Felt-animation family stories (Gulf Arabic) about everyday moments where English makes the difference. | 28 |
-| <img src="youssef-stick-figures/sample.gif" width="120"> | **[2Be with Youssef — Mistake Fixes](youssef-stick-figures/)**<br>Stick-figure family scenes (Egyptian Arabic): one common English mistake, said wrong, struck out and fixed. | 7 |
-| <img src="handwriting/sample.gif" width="120"> | **[Handwriting Reels](handwriting/)**<br>A pen writes English words and their Arabic meaning on paper — one themed word list per reel. | 250 |
-| <img src="origami-reels/sample.gif" width="120"> | **[Origami Reels](origami-reels/)**<br>Folded-paper objects unfold while the English word appears with its pronunciation in Arabic letters. | 67 |
-| <img src="clay-reels/sample.gif" width="120"> | **[Clay Reels](clay-reels/)**<br>Clay objects squash into shape while the English word appears with its pronunciation in Arabic letters. | 67 |
-| <img src="knitted-reels/sample.gif" width="120"> | **[Knitted Reels](knitted-reels/)**<br>Wool objects are knitted row by row while the English word is stitched in. | 67 |
-| <img src="woodtoy-reels/sample.gif" width="120"> | **[Wooden Toy Reels](woodtoy-reels/)**<br>Wooden toys drop and bounce on the table while the English letters bounce in. | 72 |
-| <img src="cardboard-reels/sample.gif" width="120"> | **[Cardboard Reels](cardboard-reels/)**<br>Cardboard cut-outs slide in while the English word is stamped on. | 61 |
-| <img src="marionette-reels/sample.gif" width="120"> | **[Marionette Reels](marionette-reels/)**<br>A string puppet acts out each verb while the English word swings in on a wooden sign. | 61 |
-| <img src="lowpoly-reels/sample.gif" width="120"> | **[Low-poly 3D Reels](lowpoly-reels/)**<br>Faceted 3D objects assemble from flying shards while the English word rises in. | 61 |
-| <img src="papiermache-reels/sample.gif" width="120"> | **[Papier-mache Reels](papiermache-reels/)**<br>Handmade papier-mache objects are built piece by piece while the English word is painted on. | 67 |
-| <img src="brag-reels/sample.gif" width="120"> | **[2Be Brag Reels](brag-reels/)**<br>Short phone-screen style reels that show off what the 2Be.vip platform can do, in everyday moments. | 51 |
-| <img src="slideshows/sample.jpg" width="120"> | **[Slideshows](slideshows/)**<br>Swipeable carousel posts with everyday English tips, phrases and vocabulary. | 100 |
+| <a href="https://github.com/waseemRIT/2be-vip-songs/tree/main/2Be%20Songs"><img src="samples/2be-songs.jpg" width="120"></a> | **[2Be Songs](https://github.com/waseemRIT/2be-vip-songs/tree/main/2Be%20Songs)**<br>English songs in 8 handmade material styles (22 songs each).<br><sub><a href="https://github.com/waseemRIT/2be-vip-songs/tree/main/2Be%20Songs/Cardboard">Cardboard</a> · <a href="https://github.com/waseemRIT/2be-vip-songs/tree/main/2Be%20Songs/Clay">Clay</a> · <a href="https://github.com/waseemRIT/2be-vip-songs/tree/main/2Be%20Songs/Knitted">Knitted</a> · <a href="https://github.com/waseemRIT/2be-vip-songs/tree/main/2Be%20Songs/Low-Poly%203D">Low-Poly 3D</a> · <a href="https://github.com/waseemRIT/2be-vip-songs/tree/main/2Be%20Songs/Marionette">Marionette</a> · <a href="https://github.com/waseemRIT/2be-vip-songs/tree/main/2Be%20Songs/Origami">Origami</a> · <a href="https://github.com/waseemRIT/2be-vip-songs/tree/main/2Be%20Songs/Papier-Mache">Papier-Mache</a> · <a href="https://github.com/waseemRIT/2be-vip-songs/tree/main/2Be%20Songs/Wooden%20Toy">Wooden Toy</a></sub> | 176 |
+| <a href="https://github.com/waseemRIT/2be-vip-songs/tree/main/2Be%20Felt%20Songs"><img src="samples/felt-songs.gif" width="120"></a> | **[2Be Felt Songs](https://github.com/waseemRIT/2be-vip-songs/tree/main/2Be%20Felt%20Songs)**<br>Kids' songs in a handmade felt style that teach English words with an Egyptian Arabic song. | 13 |
+| <a href="https://github.com/waseemRIT/2be-vip-songs/tree/main/Word%20Reels"><img src="samples/word-reels.gif" width="120"></a> | **[Word Reels](https://github.com/waseemRIT/2be-vip-songs/tree/main/Word%20Reels)**<br>Short reels with 5 English words and their pronunciation in Arabic letters, in 8 handmade styles (origami, clay, knitted, wooden toy, cardboard, marionette, low-poly 3D, papier-mache).<br><sub><a href="https://github.com/waseemRIT/2be-vip-songs/tree/main/Word%20Reels/Cardboard">Cardboard</a> · <a href="https://github.com/waseemRIT/2be-vip-songs/tree/main/Word%20Reels/Clay">Clay</a> · <a href="https://github.com/waseemRIT/2be-vip-songs/tree/main/Word%20Reels/Knitted">Knitted</a> · <a href="https://github.com/waseemRIT/2be-vip-songs/tree/main/Word%20Reels/Low-Poly%203D">Low-Poly 3D</a> · <a href="https://github.com/waseemRIT/2be-vip-songs/tree/main/Word%20Reels/Marionette">Marionette</a> · <a href="https://github.com/waseemRIT/2be-vip-songs/tree/main/Word%20Reels/Origami">Origami</a> · <a href="https://github.com/waseemRIT/2be-vip-songs/tree/main/Word%20Reels/Papier-Mache">Papier-Mache</a> · <a href="https://github.com/waseemRIT/2be-vip-songs/tree/main/Word%20Reels/Wooden%20Toy">Wooden Toy</a></sub> | 523 |
 
-Each post folder holds a `thumbnail.jpg`, a ready-to-paste `caption.txt` and a README with the watch/download link. Videos are stored in this repo's **Releases** (one per series) to keep the repo small.
+## [Story Series](https://github.com/waseemRIT/2be-vip-stories)
+
+Story episodes with recurring characters, each ending on why English matters.
+
+| | Style | Posts |
+|---|---|---|
+| <a href="https://github.com/waseemRIT/2be-vip-stories/tree/main/Sami%20Family"><img src="samples/sami-family.gif" width="120"></a> | **[2Be with the Sami Family](https://github.com/waseemRIT/2be-vip-stories/tree/main/Sami%20Family)**<br>Felt-animation family stories (Gulf Arabic) about everyday moments where English makes the difference. | 30 |
+|  | **[Sami Family Premium](https://github.com/waseemRIT/2be-vip-stories/tree/main/Sami%20Family%20Premium)**<br>Premium 3D family episodes (Gulf Arabic). | 2 |
+| <a href="https://github.com/waseemRIT/2be-vip-stories/tree/main/Hamada%20Shadow%20Puppet"><img src="samples/hamada-shadow-puppet.gif" width="120"></a> | **[Hamada — Shadow Puppet Stories](https://github.com/waseemRIT/2be-vip-stories/tree/main/Hamada%20Shadow%20Puppet)**<br>Short emotional shadow-puppet stories about Hamada, told by an Egyptian narrator, each ending on hope through English. | 20 |
+| <a href="https://github.com/waseemRIT/2be-vip-stories/tree/main/Haj%20Idrees%20Marionette"><img src="samples/haj-idrees.jpg" width="120"></a> | **[Haj Idrees — Marionette Theatre](https://github.com/waseemRIT/2be-vip-stories/tree/main/Haj%20Idrees%20Marionette)**<br>Marionette comedy-drama stories (Moroccan Darija) about Haj Idrees and the English he keeps running into. | 20 |
+| <a href="https://github.com/waseemRIT/2be-vip-stories/tree/main/Youssef%20Mistake%20Fixes"><img src="samples/youssef-stick-figures.gif" width="120"></a> | **[2Be with Youssef — Mistake Fixes](https://github.com/waseemRIT/2be-vip-stories/tree/main/Youssef%20Mistake%20Fixes)**<br>Stick-figure family scenes (Egyptian Arabic): one common English mistake, said wrong, struck out and fixed. | 10 |
+| <a href="https://github.com/waseemRIT/2be-vip-stories/tree/main/Woven%20Stories"><img src="samples/woven-stories.gif" width="120"></a> | **[Woven Stories](https://github.com/waseemRIT/2be-vip-stories/tree/main/Woven%20Stories)**<br>Ink-on-silk woven-thread animation: an idea told as threads weaving on a loom. | 1 |
+
+## [Reels & Slideshows](https://github.com/waseemRIT/2be-vip-reels)
+
+Promo reels for 2Be.vip, handwriting vocabulary reels, slideshows and UGC.
+
+| | Style | Posts |
+|---|---|---|
+| <a href="https://github.com/waseemRIT/2be-vip-reels/tree/main/Brag%20Reels"><img src="samples/brag-reels.jpg" width="120"></a> | **[2Be Brag Reels](https://github.com/waseemRIT/2be-vip-reels/tree/main/Brag%20Reels)**<br>Arabic promo reels for 2Be.vip in 4 styles and 3 dialects (Gulf, Egyptian, Moroccan), plus 11 single films. | 1065 videos |
+| <a href="https://github.com/waseemRIT/2be-vip-reels/tree/main/Feature%20Reels"><img src="samples/feature-reels.gif" width="120"></a> | **[2Be Feature Reels](https://github.com/waseemRIT/2be-vip-reels/tree/main/Feature%20Reels)**<br>Short phone-screen style reels that show off what the 2Be.vip platform can do, in everyday moments. | 51 |
+| <a href="https://github.com/waseemRIT/2be-vip-reels/tree/main/Handwriting%20Reels"><img src="samples/handwriting.gif" width="120"></a> | **[Handwriting Reels](https://github.com/waseemRIT/2be-vip-reels/tree/main/Handwriting%20Reels)**<br>A pen writes English words and their Arabic meaning on paper — one themed word list per reel. | 250 |
+| <a href="https://github.com/waseemRIT/2be-vip-reels/tree/main/Slideshows"><img src="samples/slideshows.jpg" width="120"></a> | **[Slideshows](https://github.com/waseemRIT/2be-vip-reels/tree/main/Slideshows)**<br>Swipeable carousel posts with everyday English tips, phrases and vocabulary (slide images + video). | 100 |
+| <a href="https://github.com/waseemRIT/2be-vip-reels/tree/main/UGC"><img src="samples/ugc.jpg" width="120"></a> | **[UGC Reels](https://github.com/waseemRIT/2be-vip-reels/tree/main/UGC)**<br>Talking-head, creator-style reels about learning English with 2Be.vip. | 1 |
+
+## How to post
+
+1. Click a style above to open its folder, then click a post.
+2. Each post folder has the **video** (`.mp4`) and a ready-to-paste **`caption.txt`** (some also have a `cover.jpg`).
+3. Click a file, then the **Download** button (top right).
+
+Posts that already went out can be reposted.
 
 Made for **[2Be.vip](https://www.2be.vip)**
 
@@ -39,38 +52,45 @@ Made for **[2Be.vip](https://www.2be.vip)**
 
 <div dir="rtl">
 
-# 2Be.vip — تعلّم الإنجليزي
+# 2Be.vip — قائمة المحتوى
 
-منشورات مجانية لتعلّم الإنجليزي من مجتمع 2Be.vip: أغانٍ وحكايات وريلز كتابة وشرائح للناطقين بالعربية.
+فيديوهات جاهزة للنشر لتعلّم الإنجليزي للناطقين بالعربية. اختر أسلوباً، افتحه، حمّل الفيديو وانسخ الكابشن.
 
-## أحدث المحتوى — حمّل من هنا
 
-- **[أغاني 2Be](https://github.com/waseemRIT/2be-vip-songs)**
-- **[قصص 2Be](https://github.com/waseemRIT/2be-vip-stories)**
-- **[ريلز 2Be](https://github.com/waseemRIT/2be-vip-reels)**
+## [أغاني 2Be](https://github.com/waseemRIT/2be-vip-songs)
 
-## السلاسل
-
-| | السلسلة | المنشورات |
+| | الأسلوب | المنشورات |
 |---|---|---|
-| <img src="felt-songs/sample.gif" width="120"> | **[أغاني 2Be باللباد](felt-songs/)**<br>أغاني أطفال بأسلوب اللباد المصنوع يدوياً، تعلّم كلمات إنجليزية من خلال أغنية بالعامية المصرية. | 13 |
-| <img src="hamada-shadow-puppet/sample.gif" width="120"> | **[حكايات حمادة — مسرح خيال الظل](hamada-shadow-puppet/)**<br>حكايات قصيرة مؤثرة بخيال الظل عن حمادة، يرويها راوٍ مصري، وتنتهي كل حكاية بأمل عن طريق الإنجليزي. | 18 |
-| <img src="woven-stories/sample.gif" width="120"> | **[حكايات منسوجة](woven-stories/)**<br>رسوم متحركة بخيوط منسوجة كالحبر على الحرير: فكرة تُروى بخيوط تُنسج على النول. | 1 |
-| <img src="sami-family/sample.gif" width="120"> | **[2Be مع عائلة سامي](sami-family/)**<br>قصص عائلية برسوم اللباد (باللهجة الخليجية) عن لحظات يومية يصنع فيها الإنجليزي الفرق. | 28 |
-| <img src="youssef-stick-figures/sample.gif" width="120"> | **[2Be مع يوسف — تصحيح الأخطاء](youssef-stick-figures/)**<br>مشاهد عائلية برسوم بسيطة (بالعامية المصرية): غلطة إنجليزية شائعة، تُقال غلط، ثم تُشطب وتُصحَّح. | 7 |
-| <img src="handwriting/sample.gif" width="120"> | **[ريلز الكتابة بخط اليد](handwriting/)**<br>قلم يكتب كلمات إنجليزية ومعناها بالعربي على الورق — قائمة كلمات بموضوع واحد في كل ريل. | 250 |
-| <img src="origami-reels/sample.gif" width="120"> | **[ريلز الأوريغامي](origami-reels/)**<br>كائنات من الورق المطوي تنفتح، والكلمة الإنجليزية تظهر مع نطقها بالحروف العربية. | 67 |
-| <img src="clay-reels/sample.gif" width="120"> | **[ريلز الصلصال](clay-reels/)**<br>أشياء من الصلصال تتشكّل أمامك، مع الكلمة الإنجليزية ونطقها بالحروف العربية. | 67 |
-| <img src="knitted-reels/sample.gif" width="120"> | **[ريلز الصوف المحبوك](knitted-reels/)**<br>أشياء تُحاك من الصوف صفاً بعد صف، مع الكلمة الإنجليزية ونطقها بالحروف العربية. | 67 |
-| <img src="woodtoy-reels/sample.gif" width="120"> | **[ريلز الألعاب الخشبية](woodtoy-reels/)**<br>ألعاب خشبية تقفز على الطاولة، مع الكلمة الإنجليزية ونطقها بالحروف العربية. | 72 |
-| <img src="cardboard-reels/sample.gif" width="120"> | **[ريلز الكرتون المقصوص](cardboard-reels/)**<br>قطع كرتون تنزلق إلى المشهد، والكلمة الإنجليزية تُختم مع نطقها بالحروف العربية. | 61 |
-| <img src="marionette-reels/sample.gif" width="120"> | **[ريلز الدمية المتحركة](marionette-reels/)**<br>دمية خيوط تمثّل الفعل أمامك، مع الفعل الإنجليزي ونطقه بالحروف العربية. | 61 |
-| <img src="lowpoly-reels/sample.gif" width="120"> | **[ريلز المجسّمات ثلاثية الأبعاد](lowpoly-reels/)**<br>مجسّمات بأوجه هندسية تتجمّع أمامك، مع الكلمة الإنجليزية ونطقها بالحروف العربية. | 61 |
-| <img src="papiermache-reels/sample.gif" width="120"> | **[ريلز ورق الجرائد المعجون](papiermache-reels/)**<br>أشياء مصنوعة يدوياً من ورق الجرائد تُبنى قطعة قطعة، مع الكلمة الإنجليزية ونطقها بالحروف العربية. | 67 |
-| <img src="brag-reels/sample.gif" width="120"> | **[ريلز مميزات 2Be](brag-reels/)**<br>ريلز قصيرة بأسلوب شاشات الهاتف والتطبيقات تعرض مميزات منصة 2Be.vip في مواقف يومية. | 51 |
-| <img src="slideshows/sample.jpg" width="120"> | **[شرائح العرض](slideshows/)**<br>منشورات شرائح تُسحب بالإصبع، فيها نصائح وعبارات ومفردات إنجليزية يومية. | 100 |
+| <a href="https://github.com/waseemRIT/2be-vip-songs/tree/main/2Be%20Songs"><img src="samples/2be-songs.jpg" width="120"></a> | **[أغاني 2Be](https://github.com/waseemRIT/2be-vip-songs/tree/main/2Be%20Songs)**<br>أغانٍ إنجليزية بـ 8 أساليب يدوية (22 أغنية لكل أسلوب). | 176 |
+| <a href="https://github.com/waseemRIT/2be-vip-songs/tree/main/2Be%20Felt%20Songs"><img src="samples/felt-songs.gif" width="120"></a> | **[أغاني 2Be باللباد](https://github.com/waseemRIT/2be-vip-songs/tree/main/2Be%20Felt%20Songs)**<br>أغاني أطفال بأسلوب اللباد المصنوع يدوياً، تعلّم كلمات إنجليزية من خلال أغنية بالعامية المصرية. | 13 |
+| <a href="https://github.com/waseemRIT/2be-vip-songs/tree/main/Word%20Reels"><img src="samples/word-reels.gif" width="120"></a> | **[ريلز الكلمات](https://github.com/waseemRIT/2be-vip-songs/tree/main/Word%20Reels)**<br>ريلز قصيرة فيها 5 كلمات إنجليزية مع نطقها بالحروف العربية، بـ 8 أساليب يدوية. | 523 |
 
-يحتوي مجلد كل منشور على صورة مصغّرة `thumbnail.jpg` وكابشن جاهز للنسخ `caption.txt` وملف README فيه رابط المشاهدة والتحميل. الفيديوهات محفوظة في قسم **Releases** في هذا المستودع (إصدار لكل سلسلة) حتى يبقى المستودع خفيفاً.
+## [قصص 2Be](https://github.com/waseemRIT/2be-vip-stories)
+
+| | الأسلوب | المنشورات |
+|---|---|---|
+| <a href="https://github.com/waseemRIT/2be-vip-stories/tree/main/Sami%20Family"><img src="samples/sami-family.gif" width="120"></a> | **[2Be مع عائلة سامي](https://github.com/waseemRIT/2be-vip-stories/tree/main/Sami%20Family)**<br>قصص عائلية برسوم اللباد (باللهجة الخليجية) عن لحظات يومية يصنع فيها الإنجليزي الفرق. | 30 |
+|  | **[عائلة سامي بريميوم](https://github.com/waseemRIT/2be-vip-stories/tree/main/Sami%20Family%20Premium)**<br>حلقات عائلية بتقنية ثلاثية الأبعاد (باللهجة الخليجية). | 2 |
+| <a href="https://github.com/waseemRIT/2be-vip-stories/tree/main/Hamada%20Shadow%20Puppet"><img src="samples/hamada-shadow-puppet.gif" width="120"></a> | **[حكايات حمادة — مسرح خيال الظل](https://github.com/waseemRIT/2be-vip-stories/tree/main/Hamada%20Shadow%20Puppet)**<br>حكايات قصيرة مؤثرة بخيال الظل عن حمادة، يرويها راوٍ مصري، وتنتهي كل حكاية بأمل عن طريق الإنجليزي. | 20 |
+| <a href="https://github.com/waseemRIT/2be-vip-stories/tree/main/Haj%20Idrees%20Marionette"><img src="samples/haj-idrees.jpg" width="120"></a> | **[الحاج إدريس — مسرح الدمى](https://github.com/waseemRIT/2be-vip-stories/tree/main/Haj%20Idrees%20Marionette)**<br>حكايات كوميدية بمسرح الدمى (بالدارجة المغربية) عن الحاج إدريس والإنجليزي اللي كيصادفو. | 20 |
+| <a href="https://github.com/waseemRIT/2be-vip-stories/tree/main/Youssef%20Mistake%20Fixes"><img src="samples/youssef-stick-figures.gif" width="120"></a> | **[2Be مع يوسف — تصحيح الأخطاء](https://github.com/waseemRIT/2be-vip-stories/tree/main/Youssef%20Mistake%20Fixes)**<br>مشاهد عائلية برسوم بسيطة (بالعامية المصرية): غلطة إنجليزية شائعة، تُقال غلط، ثم تُشطب وتُصحَّح. | 10 |
+| <a href="https://github.com/waseemRIT/2be-vip-stories/tree/main/Woven%20Stories"><img src="samples/woven-stories.gif" width="120"></a> | **[حكايات منسوجة](https://github.com/waseemRIT/2be-vip-stories/tree/main/Woven%20Stories)**<br>رسوم متحركة بخيوط منسوجة كالحبر على الحرير: فكرة تُروى بخيوط تُنسج على النول. | 1 |
+
+## [ريلز 2Be](https://github.com/waseemRIT/2be-vip-reels)
+
+| | الأسلوب | المنشورات |
+|---|---|---|
+| <a href="https://github.com/waseemRIT/2be-vip-reels/tree/main/Brag%20Reels"><img src="samples/brag-reels.jpg" width="120"></a> | **[ريلز 2Be الترويجية](https://github.com/waseemRIT/2be-vip-reels/tree/main/Brag%20Reels)**<br>ريلز ترويجية بالعربي لمنصة 2Be.vip بـ 4 أساليب و3 لهجات (خليجي، مصري، مغربي)، و11 فيلماً قصيراً. | 1065 videos |
+| <a href="https://github.com/waseemRIT/2be-vip-reels/tree/main/Feature%20Reels"><img src="samples/feature-reels.gif" width="120"></a> | **[ريلز مميزات 2Be](https://github.com/waseemRIT/2be-vip-reels/tree/main/Feature%20Reels)**<br>ريلز قصيرة بأسلوب شاشات الهاتف والتطبيقات تعرض مميزات منصة 2Be.vip في مواقف يومية. | 51 |
+| <a href="https://github.com/waseemRIT/2be-vip-reels/tree/main/Handwriting%20Reels"><img src="samples/handwriting.gif" width="120"></a> | **[ريلز الكتابة بخط اليد](https://github.com/waseemRIT/2be-vip-reels/tree/main/Handwriting%20Reels)**<br>قلم يكتب كلمات إنجليزية ومعناها بالعربي على الورق — قائمة كلمات بموضوع واحد في كل ريل. | 250 |
+| <a href="https://github.com/waseemRIT/2be-vip-reels/tree/main/Slideshows"><img src="samples/slideshows.jpg" width="120"></a> | **[شرائح العرض](https://github.com/waseemRIT/2be-vip-reels/tree/main/Slideshows)**<br>منشورات شرائح تُسحب بالإصبع، فيها نصائح وعبارات ومفردات إنجليزية يومية (صور الشرائح + فيديو). | 100 |
+| <a href="https://github.com/waseemRIT/2be-vip-reels/tree/main/UGC"><img src="samples/ugc.jpg" width="120"></a> | **[ريلز بأسلوب صنّاع المحتوى](https://github.com/waseemRIT/2be-vip-reels/tree/main/UGC)**<br>ريلز بأسلوب صنّاع المحتوى عن تعلّم الإنجليزي مع 2Be.vip. | 1 |
+
+## طريقة النشر
+
+1. اضغط على الأسلوب، ثم افتح المنشور.
+2. في كل مجلد: الفيديو (`.mp4`) وكابشن جاهز `caption.txt`.
+3. اضغط على الملف ثم **Download**.
 
 صُنع لـ **[2Be.vip](https://www.2be.vip)** — حيث تريد أن تكون
 
