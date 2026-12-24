@@ -39,7 +39,6 @@ Handwriting vocabulary reels, slideshows, feature reels and more.
 | <a href="https://github.com/waseemRIT/2be-vip-reels/tree/main/Handwriting%20Reels"><img src="samples/handwriting.gif" width="120"></a> | **[Handwriting Reels](https://github.com/waseemRIT/2be-vip-reels/tree/main/Handwriting%20Reels)**<br>A pen writes English words and their Arabic meaning on paper — one themed word list per reel. | 250 |
 | <a href="https://github.com/waseemRIT/2be-vip-reels/tree/main/Slideshows"><img src="samples/slideshows.jpg" width="120"></a> | **[Slideshows](https://github.com/waseemRIT/2be-vip-reels/tree/main/Slideshows)**<br>Swipeable carousel posts with everyday English tips, phrases and vocabulary (slide images + video). | 100 |
 | <a href="https://github.com/waseemRIT/2be-vip-reels/tree/main/UGC"><img src="samples/ugc.jpg" width="120"></a> | **[UGC Reels](https://github.com/waseemRIT/2be-vip-reels/tree/main/UGC)**<br>Talking-head, creator-style reels about learning English with 2Be.vip. | 1 |
-| <a href="https://github.com/waseemRIT/2be-vip-reels/tree/main/Cinematic%20Absurd"><img src="samples/cinematic-absurd.jpg" width="120"></a> | **[Cinematic Absurd](https://github.com/waseemRIT/2be-vip-reels/tree/main/Cinematic%20Absurd)**<br>Photoreal deadpan comedy shorts on golden 35mm film: absurd worlds like a company run by cats or knights on a Monday. | 6 |
 
 ## [Word Reels & Songs](https://github.com/waseemRIT/2be-vip-songs)
 
@@ -110,7 +109,6 @@ Made for **[2Be.vip](https://www.2be.vip)**
 | <a href="https://github.com/waseemRIT/2be-vip-reels/tree/main/Handwriting%20Reels"><img src="samples/handwriting.gif" width="120"></a> | **[ريلز الكتابة بخط اليد](https://github.com/waseemRIT/2be-vip-reels/tree/main/Handwriting%20Reels)**<br>قلم يكتب كلمات إنجليزية ومعناها بالعربي على الورق — قائمة كلمات بموضوع واحد في كل ريل. | 250 |
 | <a href="https://github.com/waseemRIT/2be-vip-reels/tree/main/Slideshows"><img src="samples/slideshows.jpg" width="120"></a> | **[شرائح العرض](https://github.com/waseemRIT/2be-vip-reels/tree/main/Slideshows)**<br>منشورات شرائح تُسحب بالإصبع، فيها نصائح وعبارات ومفردات إنجليزية يومية (صور الشرائح + فيديو). | 100 |
 | <a href="https://github.com/waseemRIT/2be-vip-reels/tree/main/UGC"><img src="samples/ugc.jpg" width="120"></a> | **[ريلز بأسلوب صنّاع المحتوى](https://github.com/waseemRIT/2be-vip-reels/tree/main/UGC)**<br>ريلز بأسلوب صنّاع المحتوى عن تعلّم الإنجليزي مع 2Be.vip. | 1 |
-| <a href="https://github.com/waseemRIT/2be-vip-reels/tree/main/Cinematic%20Absurd"><img src="samples/cinematic-absurd.jpg" width="120"></a> | **[ريلز سينمائية عبثية](https://github.com/waseemRIT/2be-vip-reels/tree/main/Cinematic%20Absurd)**<br>ريلز كوميدية واقعية بأسلوب سينمائي دافئ وجدّي في عبثيته: عوالم غريبة مثل شركة تديرها القطط وفرسان في يوم اثنين. | 6 |
 
 ## [ريلز الكلمات والأغاني](https://github.com/waseemRIT/2be-vip-songs)
 
